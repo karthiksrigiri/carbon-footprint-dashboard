@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Carbon Footprint Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Carbon Footprint & Offset Dashboard</h1>
+    <p>Industry 1.0 to Industry 4.0 – Global Analysis</p>
+  </header>
+
+  <section class="cards">
+    <div class="card">Avg CO₂ Emissions<br><span>18 Gt/year</span></div>
+    <div class="card">Carbon Offset<br><span>35%</span></div>
+    <div class="card">Renewable Energy<br><span>45%</span></div>
+    <div class="card">Net Zero Target<br><span>2050</span></div>
+  </section>
+
+  <section class="charts">
+    <div class="chart-box">
+      <h3>Carbon Emissions Across Industrial Eras</h3>
+      <canvas id="emissionChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <h3>Carbon Offset Comparison</h3>
+      <canvas id="offsetChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+      <h3>Energy Mix (Industry 4.0)</h3>
+      <canvas id="energyChart"></canvas>
+    </div>
+  </section>
+
+  <section class="table-section">
+    <h3>Regional Impact Overview</h3>
+    <table>
+      <tr>
+        <th>Region</th>
+        <th>Emission Level</th>
+        <th>Climate Impact</th>
+      </tr>
+      <tr>
+        <td>Asia</td>
+        <td>Very High</td>
+        <td>Severe</td>
+      </tr>
+      <tr>
+        <td>Europe</td>
+        <td>Medium</td>
+        <td>Controlled</td>
+      </tr>
+      <tr>
+        <td>North America</td>
+        <td>High</td>
+        <td>Moderate</td>
+      </tr>
+      <tr>
+        <td>Africa</td>
+        <td>Low</td>
+        <td>Highly Vulnerable</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="govt">
+    <h3>Government Actions</h3>
+    <div class="govt-cards">
+      <div class="govt-card">
+        <h4>Past</h4>
+        <p>No regulations, coal dependency, industrial expansion.</p>
+      </div>
+      <div class="govt-card">
+        <h4>Present</h4>
+        <p>Carbon tax, Paris Agreement, EV incentives.</p>
+      </div>
+      <div class="govt-card">
+        <h4>Future</h4>
+        <p>Net Zero goals, AI monitoring, carbon capture.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Sample Dashboard | Internship Demo Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
